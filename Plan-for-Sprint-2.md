@@ -1,4 +1,3 @@
-# **Plan for Sprint 2**
 
 ## **Objective:**
 
