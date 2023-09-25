@@ -1,5 +1,5 @@
 
-## **Objective:**
+## **Objectives**
 
 After finishing the initial setup of the project in the first sprint, the second sprint will have for objectives:
 
@@ -17,4 +17,4 @@ After finishing the initial setup of the project in the first sprint, the second
 
 -   Make sure everything is legible and organized correctly
 
-## **Dependencies and Risks:**
+## **Dependencies and Risks**
