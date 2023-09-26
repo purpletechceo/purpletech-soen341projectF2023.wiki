@@ -38,4 +38,7 @@ For this Sprint there are a few risks we must consider:
 -   Hardware or Software constraints such as inability to use the previously planned tools and technology for various reasons (difficulty, unreliability, high cost)
 
 -   Unforeseen external factors
-![Screenshot 2023-09-25 205843](https://github.com/purpletechceo/purpletech-soen341projectF2023/assets/76211101/31fa47b7-6256-49a8-a831-2331247c44ee)
+
+## Sprint Timeline
+Below is an image of the timeline that will used Sprint 2 for optimal organization purposes:
+![image](https://github.com/purpletechceo/purpletech-soen341projectF2023/assets/76211101/5b3cb62c-8609-4840-ac69-60be52a2086b)
