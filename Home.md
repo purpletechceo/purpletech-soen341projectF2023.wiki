@@ -1,4 +1,4 @@
-![](https://github.com/RyanGuzelian/Alpha_team_soen341project2023/blob/SPRINT_1/wiki/Banner%20-%201280%20x%20320%20-%20Overview.png)
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Home.png)
 
 # **Description**
 
