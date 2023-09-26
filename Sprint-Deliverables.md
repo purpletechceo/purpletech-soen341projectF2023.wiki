@@ -1,3 +1,8 @@
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Deliverables.png)
+
+Spring 1
+
+Plan for Sprint 2
 
 ## **Objectives**
 
