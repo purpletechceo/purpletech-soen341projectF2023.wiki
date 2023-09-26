@@ -1,11 +1,10 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Deliverables.png)
 
-Spring 1
+## Spring 1
 
-Plan for Sprint 2
+### Plan for Sprint 2
 
-## **Objectives**
-
+#### **Objectives**
 
 After finishing the initial setup of the project in the first Sprint, the second Sprint will have for objectives:
 
@@ -25,8 +24,7 @@ After finishing the initial setup of the project in the first Sprint, the second
 
 -   Make sure everything is legible and organized correctly
 
-## **Dependencies and Risks**
-
+#### **Dependencies and Risks**
 
 Before starting the Sprint 2 there are a few tasks that must first be completed:
 
@@ -44,6 +42,6 @@ For this Sprint there are a few risks we must consider:
 
 -   Unforeseen external factors
 
-## Sprint Timeline
+#### Sprint Timeline
 Below is an image(subject to change) of the timeline that will used Sprint 2 for optimal organization purposes:
 ![image](https://github.com/purpletechceo/purpletech-soen341projectF2023/assets/76211101/5b3cb62c-8609-4840-ac69-60be52a2086b)
