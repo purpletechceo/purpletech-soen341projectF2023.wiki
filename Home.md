@@ -16,4 +16,4 @@
 * **Back-End Developer**: 
 * **Full-Stack Developer**: 
 
-# Technology: 
+# Technology
