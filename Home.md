@@ -130,6 +130,30 @@ Limited Customization | ✓ |   |  
 Scalability Limits | ✓ |   |  
 
 
+<html><body>
+<!--StartFragment--><p><em>Back-End Frameworks:</em></p>
+
+
+Aspect | Django | Flask | Express.js
+-- | -- | -- | --
+Overall Rating (Out of 5) | Excellent (5) | Good (4) | Good (4)
+Robust Security | ✓ |   |  
+Scalability | ✓ |   |  
+Built-in Features | ✓ |   |  
+Learning Curve | Moderate | Moderate | Complex
+Overhead |   |   |  
+Lacks Features |   | ✓ |  
+Scalability Challenges |   | ✓ |  
+JavaScript-Based |   |   | ✓
+Complexity |   |   | Complex
+Lack of Built-in Features |   | ✓ | ✓
+
+
+<!--EndFragment-->
+</body>
+</html>
+
+
 <p>In summary, for our real estate web app project, Streamlit and Django are strong choices due to their alignment with our goals. Other frameworks are viable options, however, for the scope of this project we believe the simple implementation of Streamlit and Django will be ideal</p>
 <!--EndFragment-->
 </body>
