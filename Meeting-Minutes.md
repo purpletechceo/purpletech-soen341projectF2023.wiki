@@ -1,1 +1,1 @@
-![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Minutes.png)
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Meeting%20Minutes.png)
