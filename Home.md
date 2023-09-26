@@ -145,7 +145,7 @@ Overhead |   |   |  
 Lacks Features |   | ✓ |  
 Scalability Challenges |   | ✓ |  
 JavaScript-Based |   |   | ✓
-Complexity |   |   | Complex
+Complexity |Moderate   |Moderate   | Complex
 Lack of Built-in Features |   | ✓ | ✓
 
 
