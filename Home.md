@@ -10,7 +10,7 @@
 
 **User Story 1:**
 
-Home buyer Property Search “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
+Home Buyer Property Search: “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
 
 The user story revolves around a home buyer's objective to efficiently search for their ideal property seeking a platform that gives them the ability to filter properties based on various criteria such as location, price range, number of bedrooms, and amenities. Additionally, the home buyer expects the search results to be presented in a user-friendly and easily navigable format, additionally to enhance the user’s experience, there shall be an option for users to save properties as favorites, ensuring they can revisit and consider their preferred options later.
 
@@ -34,7 +34,7 @@ Acceptance Criteria:
 
 **User Story 3:**
 
-Property Visit Request As a home buyer, I want to request a visit to a property I'm interested in, so that I can inspect it in person.
+Property Visit Request: "As a home buyer, I want to request a visit to a property I'm interested in, so that I can inspect it in person."
 
 This user story revolves around the home buyer's objective of arranging a visit to a property of interest for an in person inspection. The user expects a straightforward process where they can choose a specific property, provide their preferred date and time for the visit, and submit a visit request. Upon submission, the system is responsible for sending a confirmation email to the user, ensuring they are aware of their scheduled visit while notifying the property owner or broker, facilitating coordination and communication between the parties involved in the property visit.
 
@@ -46,16 +46,16 @@ Acceptance Criteria:
 
 **User story 4:**
 
-As an administrator, I want to have the ability to control brokers’/homeowners’ account/activity so that I can remove or ameliorate unusual/inappropriate behavior from their accounts.
+Administrator Operations on Brokers: "As an administrator, I want to have the ability to control brokers’/homeowners’ account/activity so that I can remove or ameliorate inappropriate behavior from their accounts."
 
 As an administrator of the web application, this user wants to have complete control of the brokers. They prefer to review and verify information for every account that is signed up. Moreover, they need to have the ability to approve a listing before it is posted to avoid spams, fraud and inappropriate behavior from the advertisements. Once any unusual activity is detected, the administrators can warn/notify the brokers. If the problem is persistent from an account, the administrator shall have the ability to delete the account completely.
 
 Acceptance Criteria:
 
-- Add brokers onto the application once an account is signed up (When brokers sign up for an account, I want to be able to access their information that they have input by clicking on their profiles and details about their profile)
-- The properties listed by brokers can be approved before posting (Given that a broker lists a property, when I perform an approval, then the advertisement is posted)
-- The brokers can be notified or warned
-- The brokers’ account or listed property can be accessed and suspended/deleted if any activity is inappropriate
+- Add brokers onto the application once an account is signed up. 
+- The properties listed by brokers can be approved before posting. 
+- The brokers can be notified or warned.
+- The brokers’ account or listed property can be accessed and suspended/deleted if any activity is inappropriate.
 
 # Team Members and Roles
 * **Product Owner**:  
