@@ -55,7 +55,7 @@ Acceptance Criteria:
 - Add brokers onto the application once an account is signed up. 
 - The properties listed by brokers can be approved before posting. 
 - The brokers can be notified or warned.
-- The brokers’ account or listed property can be accessed and suspended/deleted if any activity is inappropriate.
+- The brokers’ account or listed property can be accessed and deleted if any activity is inappropriate.
 
 # Team Members and Roles
 * **Product Owner**:  
