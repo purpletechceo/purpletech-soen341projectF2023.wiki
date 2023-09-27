@@ -22,7 +22,7 @@ Acceptance Criteria:
 
 **User Story 2:**
 
-Broker Property Listing Management As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date.
+Broker Property Listing Management: "As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date."
 
 The user story revolves around the broker’s objective to efficiently manage their property listings to ensure that they remain up to date. The broker requires a user-friendly dashboard accessible upon login. This dashboard should offer clear options to add new property listings, edit existing ones, and remove listings as needed. When adding a new property, the broker shall be able to input property details, streamlining the process of keeping their listings up-to-date for potential buyers and renters.
 
