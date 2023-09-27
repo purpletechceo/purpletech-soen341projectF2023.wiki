@@ -8,6 +8,31 @@
 
 # **Core Features**
 
+**User Story 1:**
+
+- Home buyer Property Search “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
+
+The user story revolves around a home buyer's objective to efficiently search for their ideal property seeking a platform that gives them the ability to filter properties based on various criteria such as location, price range, number of bedrooms, and amenities. Additionally, the home buyer expects the search results to be presented in a user-friendly and easily navigable format, additionally to enhance the user’s experience, there shall be an option for users to save properties as favorites, ensuring they can revisit and consider their preferred options later.
+
+Acceptance Criteria:
+
+- The user can filter properties by location, price range, number of bedrooms, and amenities.
+- The search results should be displayed in a user-friendly and easily navigable format.
+- The user should have the option to save properties as favorites.
+
+**User Story 2:**
+
+Broker Property Listing Management As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date.
+
+The user story revolves around the broker’s objective to efficiently manage their property listings to ensure that they remain up to date. The broker requires a user-friendly dashboard accessible upon login. This dashboard should offer clear options to add new property listings, edit existing ones, and remove listings as needed. When adding a new property, the broker shall be able to input property details, streamlining the process of keeping their listings up-to-date for potential buyers and renters.
+
+Acceptance Criteria:
+
+- The broker can log in and access their dashboard.
+- The dashboard includes options to add new property listings, edit existing ones, and remove listings.
+- When adding a new listing, the broker can provide property details and images.
+
+
 # Team Members and Roles
 * **Product Owner**:  
 * **Scrum Master & Full-Stack Developer**: 
