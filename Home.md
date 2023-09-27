@@ -10,7 +10,7 @@
 
 **User Story 1:**
 
-- Home buyer Property Search “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
+Home buyer Property Search “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
 
 The user story revolves around a home buyer's objective to efficiently search for their ideal property seeking a platform that gives them the ability to filter properties based on various criteria such as location, price range, number of bedrooms, and amenities. Additionally, the home buyer expects the search results to be presented in a user-friendly and easily navigable format, additionally to enhance the user’s experience, there shall be an option for users to save properties as favorites, ensuring they can revisit and consider their preferred options later.
 
