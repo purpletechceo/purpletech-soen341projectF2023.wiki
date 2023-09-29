@@ -7,55 +7,65 @@
 
 
 # **Core Features**
+### USER STORY 1
+**Home Buyer Property Search**
+*As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home.*
 
-**User Story 1:**
+**Acceptance Criteria:**
+- I want to efficiently search for my ideal property seeking a platform that gives me the ability to filter properties based on various criteria such as location, price range, number of bedrooms, and amenities.
+- Additionally, I expect the search results to be presented in a user-friendly and easily navigable format.
+- Additionally, to enhance my experience, there should be an option for me to save properties as favorites, ensuring that I can revisit and consider my preferred options later.
 
-Home Buyer Property Search: “As a home buyer, I want to be able to search for properties with specific criteria so that I can find the perfect home”.
-
-The user story revolves around a home buyer's objective to efficiently search for their ideal property seeking a platform that gives them the ability to filter properties based on various criteria such as location, price range, number of bedrooms, and amenities. Additionally, the home buyer expects the search results to be presented in a user-friendly and easily navigable format, additionally to enhance the user’s experience, there shall be an option for users to save properties as favorites, ensuring they can revisit and consider their preferred options later.
-
-Acceptance Criteria:
-
+**Task Breakdown:**
 - The user can filter properties by location, price range, number of bedrooms, and amenities.
 - The search results should be displayed in a user-friendly and easily navigable format.
 - The user should have the option to save properties as favorites.
 
-**User Story 2:**
+### USER STORY 2
+**Broker Property Listings Management**
+*As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date.*
 
-Broker Property Listing Management: "As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date."
+**Acceptance Criteria:**
+- I want to efficiently manage my property listings to ensure that they remain up to date. I require a user-friendly dashboard accessible upon login.
+- This dashboard should offer clear options to add new property listings, edit existing ones, and remove listings as needed.
+- When adding a new property, I shall be able to input property details, streamlining the process of keeping their listings up-to-date for potential buyers and renters.
 
-The user story revolves around the broker’s objective to efficiently manage their property listings to ensure that they remain up to date. The broker requires a user-friendly dashboard accessible upon login. This dashboard should offer clear options to add new property listings, edit existing ones, and remove listings as needed. When adding a new property, the broker shall be able to input property details, streamlining the process of keeping their listings up-to-date for potential buyers and renters.
-
-Acceptance Criteria:
-
+**Task Breakdown:**
 - The broker can log in and access their dashboard.
 - The dashboard includes options to add new property listings, edit existing ones, and remove listings.
 - When adding a new listing, the broker can provide property details and images.
 
-**User Story 3:**
+### USER STORY 3
+**Property Visit Request**
+*As a home buyer, I want to request a visit to a property I'm interested in, so that I can inspect it in person.*
 
-Property Visit Request: "As a home buyer, I want to request a visit to a property I'm interested in, so that I can inspect it in person."
+**Acceptance Criteria:**
+- I want to arrange a visit to a property of interest for an in-person inspection.
+- I expect a straightforward process where I can choose a specific property, provide my preferred date and time for the visit, and submit a visit request.
+- Upon submission, the system is responsible for sending me a confirmation email, ensuring that I am aware of my scheduled visit while notifying the property owner or broker, facilitating coordination and communication between the parties involved in the property visit.
 
-This user story revolves around the home buyer's objective of arranging a visit to a property of interest for an in person inspection. The user expects a straightforward process where they can choose a specific property, provide their preferred date and time for the visit, and submit a visit request. Upon submission, the system is responsible for sending a confirmation email to the user, ensuring they are aware of their scheduled visit while notifying the property owner or broker, facilitating coordination and communication between the parties involved in the property visit.
-
-Acceptance Criteria:
-
+**Task Breakdown:**
 - The user can select a property and submit a visit request.
 - The request includes the preferred date and time for the visit.
 - The system sends a confirmation email to the user and notifies the property owner or broker.
 
-**User story 4:**
+### USER STORY 4
+**Administrator Broker Accounts Management**
+*As an administrator, I want to have the ability to control brokers’ account/activity so that I can remove or ameliorate inappropriate behavior from their accounts.*
 
-Administrator Operations on Brokers: "As an administrator, I want to have the ability to control brokers’/homeowners’ account/activity so that I can remove or ameliorate inappropriate behavior from their accounts."
+**Acceptance Criteria:**
+- I want to have control over the brokers’ accounts. I prefer to review and verify information for every account that is signed up.
+- Moreover, I need to have the ability to approve a listing before it is posted to avoid spams, fraud, and inappropriate behavior from the advertisements.
+- Once any unusual activity is detected, I can warn the brokers.
+- If a problem is persistent from an account, I shall have the ability to remove the account completely.
 
-As an administrator of the web application, this user wants to have complete control of the brokers. They prefer to review and verify information for every account that is signed up. Moreover, they need to have the ability to approve a listing before it is posted to avoid spams, fraud and inappropriate behavior from the advertisements. Once any unusual activity is detected, the administrators can warn/notify the brokers. If the problem is persistent from an account, the administrator shall have the ability to delete the account completely.
+**Task Breakdown:**
+- Upon request, this user will have full access to brokers’ information.
+- Once created, property listings will be sent to this user for approval.
+- This user will have an option to send a warning message to brokers.
+- This user can delete broker(s)’ accounts from the application.
 
-Acceptance Criteria:
 
-- Add brokers onto the application once an account is signed up. 
-- The properties listed by brokers can be approved before posting. 
-- The brokers can be notified or warned.
-- The brokers’ account or listed property can be accessed and deleted if any activity is inappropriate.
 
 # Team Members and Roles
 * **Product Owner**:  
