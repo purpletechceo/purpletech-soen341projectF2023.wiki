@@ -42,6 +42,4 @@ For this Sprint there are a few risks we must consider:
 
 -   Unforeseen external factors
 
-#### Sprint Timeline
-Below is an image(subject to change) of the timeline that will used Sprint 2 for optimal organization purposes:
-![image](https://github.com/purpletechceo/purpletech-soen341projectF2023/assets/76211101/5b3cb62c-8609-4840-ac69-60be52a2086b)
+https://docs.google.com/spreadsheets/d/1BJcU6_dGya_ZcgUT_gktHj3uYUG-qrElOD8zLwHwGek/edit?usp=sharing
