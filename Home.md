@@ -68,12 +68,12 @@
 
 
 # Team Members and Roles
-* **Product Owner**:  
-* **Scrum Master & Full-Stack Developer**: 
-* **Front-End Developer**: 
-* **Front-End Developer**: 
-* **Back-End Developer**: 
-* **Full-Stack Developer**: 
+- Lead Front-end Developer: Huy Minh Le 
+- Front-end Developer/Secretery: Oyeyimika Adeoye
+- Scrum Master/Front-end Developer: Allaye Dicko
+- Lead Backend Developer: Shad Murshed
+- Backend Developer: Sadee Shadman
+- Backend Developer: Grecia O'Brien
 
 # Technology
 
