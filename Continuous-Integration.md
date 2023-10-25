@@ -23,3 +23,6 @@ As these are external packages, these dependencies should be included in the req
 `pip freeze > requirements.txt`
 
 # Statistics
+`flake8 --statistics`
+
+# Unit Tests
