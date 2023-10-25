@@ -10,12 +10,13 @@ A standard practice that goes hand in hand with testing is calculating code cove
 
 # Installation
 Run the following commands on the terminal:
-1. `pip install flake8`
-2. `pip install pytest`
-3. `pip install pytest-cov`
+`pip install flake8`
+
+`pip install pytest`
+`pip install pytest-cov`
 
 # Requirements
 As these are external packages, these dependencies should be included in the requirements.txt file. 
-4. `pip freeze > requirements.txt`
+`pip freeze > requirements.txt`
 
 # Statistics
