@@ -26,5 +26,3 @@ As these are external packages, these dependencies should be included in the req
 
 # Statistics
 `flake8 --statistics`
-
-# Unit Tests
