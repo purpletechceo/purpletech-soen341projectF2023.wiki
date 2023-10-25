@@ -9,10 +9,10 @@ The second step is unit testing. A unit test is designed to check a single funct
 A standard practice that goes hand in hand with testing is calculating code coverage. Code coverage is the percentage of source code that is “covered” by your tests. pytest has an extension, pytest-cov, that helps you understand your code coverage.
 
 # Installation
-`pip install flake8`
-`pip install pytest`
-`pip install pytest-cov`
+Run the following commands on the terminal:
+1. `pip install flake8`
+2. `pip install pytest`
+3. `pip install pytest-cov`
 
 # Requirements
-
-
+As these are external packages, these dependencies are included in the requirements.txt file. This will allow all team members the environment. 
