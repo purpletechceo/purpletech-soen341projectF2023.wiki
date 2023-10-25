@@ -1,0 +1,14 @@
+Testing
+
+Testing involves the following two steps:
+
+1. Linting
+
+The first step involves linting—running a program, called a linter, to analyze code for potential errors. 
+flake8 is commonly used to check if your code conforms to the standard Python coding style. Linting makes sure your code is easy to read for the rest of the Python community.
+
+2. Unit Testing 
+The second step is unit testing. A unit test is designed to check a single function, or unit, of code. Python comes with a standard unit testing library, but other libraries exist and are very popular. 
+
+A standard practice that goes hand in hand with testing is calculating code coverage. Code coverage is the percentage of source code that is “covered” by your tests. pytest has an extension, pytest-cov, that helps you understand your code coverage.
+
