@@ -15,4 +15,7 @@ Run the following commands on the terminal:
 3. `pip install pytest-cov`
 
 # Requirements
-As these are external packages, these dependencies are included in the requirements.txt file. This will allow all team members the environment. 
+As these are external packages, these dependencies should be included in the requirements.txt file. 
+4. `pip freeze > requirements.txt`
+
+# Statistics
