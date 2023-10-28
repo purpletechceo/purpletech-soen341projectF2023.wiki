@@ -14,9 +14,9 @@
 - The search results should be displayed in a user-friendly and easily navigable format.
 - The user should have the option to save properties as favorites.
 
-**Acceptance Tests (AT)**  
+**Acceptance Tests (AT):**  
 
-**Test 1: Search Accuracy**  
+Test 1: Search Accuracy  
 The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.
 
 Input: 
@@ -31,7 +31,7 @@ Output:
 
 - Properties matched are displayed or error message indicating a missing field, invalid data or no properties found  
 
-**Test 2: Filtering**   
+Test 2: Filtering  
 The user should be able to filter and sort the results based on their preferences.  
 
 Input:  
@@ -61,7 +61,8 @@ Output:
 - The dashboard includes options to add new property listings, edit existing ones, and remove listings.
 - When adding a new listing, the broker can provide property details and images.
 
-**Acceptance Tests (AT)**
+**Acceptance Tests (AT):**  
+
 Test 1: Property Creation   
 The user should be able to create a new property listing by filling out the required fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should be able to upload images of the property and view them in the listing.  
 
@@ -76,7 +77,8 @@ Tests:
 Output:
 - OK or error message indicating a missing field, invalid data or image size too big  
 
-Test 2: Property Update - The user should be able to update an existing property listing by editing the relevant fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should be able to delete or add images of the property and view them in the updated listing.  
+Test 2: Property Update  
+The user should be able to update an existing property listing by editing the relevant fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should be able to delete or add images of the property and view them in the updated listing.  
 
 Input: 
 - Updated data into the required fields with specific requirements
@@ -106,8 +108,7 @@ Output:
 - The request includes the preferred date and time for the visit.
 - The system sends a confirmation email to the user and notifies the property owner or broker.
 
-**Acceptance Tests (AT)**  
-
+**Acceptance Tests (AT):**  
 Test 1: Request Submission   
 The user should be able to submit a visit request by filling out the required fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should receive a confirmation message after submitting the request.  
 
@@ -157,7 +158,7 @@ Output:
 - This user will have an option to send a warning message to brokers.
 - This user can delete broker(s)’ accounts from the application.
 
-**Acceptance Tests (AT)**  
+**Acceptance Tests (AT):**  
 
 Test 1: User Management  
 The administrator should be able to create, edit, and delete broker accounts. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The administrator should be able to assign different roles and permissions to users based on their responsibilities.  
