@@ -14,6 +14,26 @@
 - The search results should be displayed in a user-friendly and easily navigable format.
 - The user should have the option to save properties as favorites.
 
+**Acceptance Tests (AT)**
+1. Test 1: Search Accuracy - The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.
+> Input: 
+Data into the required fields with specific search requirements
+> Tests: 
+Tests for data validity satisfying proper input for the search requirements
+Tests for search matching a property name or location
+> Output:
+Properties matched are displayed or error message indicating a missing field, invalid data or no properties found
+2. Filtering - The user should be able to filter and sort the results based on their preferences.
+> Input: 
+Selection of data (e.g property type) from checkboxes based on criteria
+Data (e.g number of rooms, bathrooms) into the required fields with specific requirements
+Selection of price from a bar of different price ranges
+> Tests: 
+Tests for data displayed with chosen filter
+Tests for input data being too high 
+> Output:
+Properties matched are displayed or error message indicating invalid data or no properties match the filter
+
 ### USER STORY 2
 **Broker Property Listings Management**
 *As a broker, I want to manage my property listings, including adding, editing, and removing properties, to keep my listings up-to-date.*
@@ -28,6 +48,29 @@
 - The dashboard includes options to add new property listings, edit existing ones, and remove listings.
 - When adding a new listing, the broker can provide property details and images.
 
+**Acceptance Tests (AT)**
+1. Test 1: Property Creation - The user should be able to create a new property listing by filling out the required fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should be able to upload images of the property and view them in the listing.
+> Input: 
+Data into the required fields with specific requirements
+Images into the required image fields
+> Tests: 
+Tests for data validity satisfying proper input for the requirements
+Tests for size of the total number of images being too big 
+> Output:
+OK or error message indicating a missing field, invalid data or image size too big
+2. Test 2: Property Update - The user should be able to update an existing property listing by editing the relevant fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should be able to delete or add images of the property and view them in the updated listing.
+> Input: 
+Updated data into the required fields with specific requirements
+Updated images into the required image fields
+A button to delete or add images 
+A button to delete the listing
+> Tests: 
+Tests for updated data validity satisfying proper input for the requirements
+Tests for updated size of the total number of images being too big
+Tests for delete button successfully deleting pre-existing data
+> Output:
+OK or error message indicating a missing field, invalid data or image size too big
+
 ### USER STORY 3
 **Property Visit Request**
 *As a home buyer, I want to request a visit to a property I'm interested in, so that I can inspect it in person.*
@@ -41,6 +84,31 @@
 - The user can select a property and submit a visit request.
 - The request includes the preferred date and time for the visit.
 - The system sends a confirmation email to the user and notifies the property owner or broker.
+
+**Acceptance Tests (AT)**
+1. Test 1: Request Submission - The user should be able to submit a visit request by filling out the required fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should receive a confirmation message after submitting the request.
+> Input: 
+Data into the required fields with specific requirements
+A submission button issuing a confirmation email to the user
+> Tests: 
+Tests for data validity satisfying proper input for the requirements
+Tests for multiple requests at the same time
+Tests for multiple requests to the same property
+Tests for confirmation email being sent with visit information
+> Output:
+OK or error message indicating a missing field, invalid data, multiple requests or unsent email (e.g invalid email address)
+2. Test 2: Request Management - The user should be able to view and manage their visit requests. The website should display all the relevant information about the request, such as the date, time, and name of the visitor. The user should be able to cancel or reschedule the visit if necessary.
+> Input: 
+A button to display all visit requests
+A button to cancel a visit request (if the property is sold before the visit date)
+A button to reschedule a visit request
+> Tests: 
+Tests for all data displayed 
+Tests for visit requests cancelled at the last hour
+Tests for multiple consecutive reschedules 
+> Output:
+OK or message indicating a no visit requests
+OK or error message indicating - cannot cancel now or cannot reschedule this visit request 
 
 ### USER STORY 4
 **Administrator Broker Accounts Management**
@@ -58,11 +126,35 @@
 - This user will have an option to send a warning message to brokers.
 - This user can delete broker(s)’ accounts from the application.
 
+**Acceptance Tests (AT)**
+1. Test 1: User Management - The administrator should be able to create, edit, and delete broker accounts. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The administrator should be able to assign different roles and permissions to users based on their responsibilities.
+> Input: 
+New or updated data into the required fields with specific requirements
+A checkbox to select different permissions given to a users
+A button to suspend/delete a broker
+> Tests: 
+Tests for data validity satisfying proper input for the requirements
+Tests for new user data being same as a pre-existing user
+Tests for users having access to features as a result of permissions
+Tests for deleted user not being able to login
+Test for suspended user not being able to post a listing
+> Output:
+OK or error message to administrator indicating missing field, invalid data or user already exists
+OK or error message to users indicating access denied, account restricted or not found (during login)
+2. Test 2: Property Management - The administrator should be able to manage all the properties listed on the website. The website should display all the relevant information about each property, such as its status, price, and location. The administrator should be able to edit or delete any property listing if necessary.
+> Input: 
+A button to approve a listing to make it available to public
+A button to delete a listing 
+> Tests: 
+Tests for approve successfully making a listing public
+Tests for delete deleting a pending or approved property
+> Output:
+OK or error message indicating property not found
 
 
 # Team Members and Roles
 - Lead Front-end Developer: Huy Minh Le 
-- Front-end Developer/Secretery: Oyeyimika Adeoye
+- Front-end Developer/Secretary: Oyeyimika Adeoye
 - Scrum Master/Front-end Developer: Allaye Dicko
 - Lead Backend Developer: Shad Murshed
 - Backend Developer: Sadee Shadman
