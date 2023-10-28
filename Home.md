@@ -14,9 +14,13 @@
 - The search results should be displayed in a user-friendly and easily navigable format.
 - The user should have the option to save properties as favorites.
 
-**Acceptance Tests (AT)**
-***Test 1: Search Accuracy** - The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.*
-* Input: 
+**Acceptance Tests (AT)**  
+
+**Test 1: Search Accuracy**  
+ 
+The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.
+
+Input: 
 - Data into the required fields with specific search requirements
 * Tests: 
 - Tests for data validity satisfying proper input for the search requirements
