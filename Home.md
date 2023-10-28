@@ -108,7 +108,8 @@ Output:
 - The request includes the preferred date and time for the visit.
 - The system sends a confirmation email to the user and notifies the property owner or broker.
 
-**Acceptance Tests (AT):**  
+**Acceptance Tests (AT):**    
+
 Test 1: Request Submission   
 The user should be able to submit a visit request by filling out the required fields. The website should validate the input data and provide helpful error messages if any fields are missing or invalid. The user should receive a confirmation message after submitting the request.  
 
