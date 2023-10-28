@@ -17,7 +17,6 @@
 **Acceptance Tests (AT)**  
 
 **Test 1: Search Accuracy**  
- 
 The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.
 
 Input: 
