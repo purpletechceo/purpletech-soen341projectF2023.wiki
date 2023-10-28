@@ -17,12 +17,12 @@
 **Acceptance Tests (AT)**
 Test 1: Search Accuracy - The user should be able to find the desired property by entering the correct search criteria. The search results should be accurate and relevant to the user’s search criteria.
 * Input: 
-1. Data into the required fields with specific search requirements
+- Data into the required fields with specific search requirements
 * Tests: 
-1. Tests for data validity satisfying proper input for the search requirements
-2. Tests for search matching a property name or location
-*  Output:
-Properties matched are displayed or error message indicating a missing field, invalid data or no properties found
+- Tests for data validity satisfying proper input for the search requirements
+- Tests for search matching a property name or location
+* Output:
+- Properties matched are displayed or error message indicating a missing field, invalid data or no properties found
 Test 2: Filtering - The user should be able to filter and sort the results based on their preferences.
 * Input: 
 1. Selection of data (e.g property type) from checkboxes based on criteria
