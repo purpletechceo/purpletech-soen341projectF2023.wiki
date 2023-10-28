@@ -22,19 +22,22 @@ The user should be able to find the desired property by entering the correct sea
 
 Input: 
 - Data into the required fields with specific search requirements
-* Tests: 
+Tests:  
+
 - Tests for data validity satisfying proper input for the search requirements
 - Tests for search matching a property name or location
-* Output:
+Output:  
+
 - Properties matched are displayed or error message indicating a missing field, invalid data or no properties found
-Test 2: Filtering - The user should be able to filter and sort the results based on their preferences.
-* Input: 
-1. Selection of data (e.g property type) from checkboxes based on criteria
-2. Data (e.g number of rooms, bathrooms) into the required fields with specific requirements
-3. Selection of price from a bar of different price ranges
-* Tests: 
-1. Tests for data displayed with chosen filter
-2. Tests for input data being too high 
+**Test 2: Filtering** The user should be able to filter and sort the results based on their preferences.
+Input:  
+
+- Selection of data (e.g property type) from checkboxes based on criteria
+- Data (e.g number of rooms, bathrooms) into the required fields with specific requirements
+- Selection of price from a bar of different price ranges
+Tests: 
+- Tests for data displayed with chosen filter
+- Tests for input data being too high 
 * Output:
 Properties matched are displayed or error message indicating invalid data or no properties match the filter
 
