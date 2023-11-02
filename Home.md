@@ -194,6 +194,61 @@ Tests:
 Output:
 - OK or error message indicating property not found
 
+### USER STORY 5
+
+**Title:** Search for Brokers
+
+**Description:**
+As a user, I want to search for brokers by keywords such as their name or last name so I can select my preferred broker. When I select a broker from the search results, I expect to see their complete information, including phone, email, license number, and agency. Additionally, there should be a form to request information from the selected broker, and a link to view the active property listings on the website associated with that broker.
+
+**Acceptance Criteria:**
+
+1. The system should provide a search feature where I can enter keywords (name or last name) to find brokers.
+
+2. When I select a broker from the search results, the system should display their complete information, including phone, email, license number, and agency.
+
+3. There should be a form to request information from the selected broker.
+
+4. The broker's profile should also include a link to view their active property listings on the website.
+
+**Task Breakdown:**
+
+1. Implement a keyword search functionality for brokers' names and last names.
+
+2. Display the complete information of a selected broker, including phone, email, license number, and agency.
+
+3. Create a form for users to request information from the selected broker.
+
+4. Add a link to display the active property listings associated with the selected broker.
+
+### USER STORY 6
+
+**Title:** Submit an Offer (Promise to Purchase)
+
+**Description:**
+As a user, I want the ability to submit an offer (promise to purchase) for a property listed on the website so I can purchase a desired property. This option should be available only for properties that are for sale. The promise to purchase form should include specific information such as the buyer broker's details, buyer's name, address, emails, property address (auto-filled when selecting a property), offered price, deed of sale date, and occupancy date.
+
+**Acceptance Criteria:**
+
+1. Brokers should have the option to submit a promise to purchase for properties listed on the website, but this option should only be available for properties that are for sale.
+
+2. The promise to purchase form should collect the following information:
+   - Buyer broker's information (Name, license number, Agency)
+   - Buyer's name, address, and email details
+   - Property address (auto-filled when a property is selected)
+   - Offered price
+   - Deed of sale date
+   - Occupancy date
+
+**Task Breakdown:**
+
+1. Implement the option for brokers to submit a promise to purchase for properties on sale.
+
+2. Create a promise to purchase form that includes fields for all required information.
+
+3. Develop an automatic filling mechanism for the property address when a broker selects a property.
+
+4. Ensure that the form captures and saves the submitted promise to purchase details for further processing.
 
 # Team Members and Roles
 - Lead Front-end Developer: Huy Minh Le 
