@@ -148,8 +148,8 @@ Output:
 *As an administrator, I want to have the ability to control brokers’ account/activity so that I can remove or ameliorate inappropriate behavior from their accounts.*
 
 **Acceptance Criteria:**
-- I want to have control over the brokers’ accounts. I prefer to review and verify information for every account that is signed up.
-- Moreover, I need to have the ability to approve a listing before it is posted to avoid spams, fraud, and inappropriate behavior from the advertisements.
+- I want to have control over the brokers’ accounts. When I click on a broker's profiles, I can review and verify information for the selected account.
+- When I click on approve, a pending listing goes live on the website for everyone to view. This is done to avoid spams or frauds.
 - Once any unusual activity is detected, I can warn the brokers.
 - If a problem is persistent from an account, I shall have the ability to remove the account completely.
 
