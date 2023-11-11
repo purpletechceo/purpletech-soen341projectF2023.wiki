@@ -224,6 +224,7 @@ As a user, I want to search for brokers by keywords such as their name or last n
 **Acceptance Tests (AT):** 
 
 Test 1: Search and Display Broker Information
+The user can search and select for brokers. The system should display a list of brokers matching the search and show complete information upon selection.
 
 Input:
 - User enters “John” in the search bar.
@@ -238,6 +239,7 @@ Output:
 - The system should display the complete information of “John Doe”.
 
 Test 2: Request Information and View Property Listings
+On a broker's profile page, a user should be able to request more information and views active listings. The system should confirm the request and display the broker's active listings.
 
 Input:
 - User is on the profile page of “John Doe”.
@@ -285,6 +287,7 @@ As a user, I want the ability to submit an offer (promise to purchase) for a pro
 **Acceptance Tests (AT):** 
 
 Test 1: Submit Promise to Purchase
+The broker should be able to select a property that is for sale and fills out the promise to purchase form with the required information. The system should display a confirmation message that the promise to purchase has been submitted.
 
 Input:
 - Broker selects a property that is for sale.
@@ -298,6 +301,7 @@ Output:
 - The system should display a confirmation message that the promise to purchase has been submitted.
 
 Test 2: Auto-fill Property Address
+The broker should be able to select a property that is for sale. The system should auto-fill the property address in the promise to purchase form and display the correct property address.
 
 Input:
 - Broker selects a property that is for sale.
