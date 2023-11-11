@@ -224,31 +224,32 @@ As a user, I want to search for brokers by keywords such as their name or last n
 **Acceptance Tests (AT):** 
 
 Test 1: Search and Display Broker Information
-Inputs:
+
+Input:
 - User enters “John” in the search bar.
 - User selects “John Doe” from the search results.
 
-Actions:
+Tests:
 - The system searches for brokers with the name “John”.
 - The system displays the complete information of “John Doe” including phone, email, license number, and agency.
 
-Outputs:
+Output:
 - The system should display a list of brokers with the name “John”.
 - The system should display the complete information of “John Doe”.
 
 Test 2: Request Information and View Property Listings
 
-Inputs:
+Input:
 - User is on the profile page of “John Doe”.
 - User fills out the form to request more information.
 - User clicks on the link to view active property listings.
 
-Actions:
+Tests:
 - The system displays a form for the user to request more information.
 - The system sends the user’s request to “John Doe”.
 - The system redirects the user to the page with active property listings of “John Doe”.
 
-Outputs:
+Output:
 - The system should confirm that the request has been sent.
 - The system should display the active property listings of “John Doe”.
 
