@@ -282,6 +282,32 @@ As a user, I want the ability to submit an offer (promise to purchase) for a pro
 
 4. Ensure that the form captures and saves the submitted promise to purchase details for further processing.
 
+**Acceptance Tests (AT):** 
+
+Test 1: Submit Promise to Purchase
+
+Input:
+- Broker selects a property that is for sale.
+- Broker fills out the promise to purchase form with the required information.
+
+Tests:
+- The system displays the promise to purchase form when a broker selects a property that is for sale.
+- The system saves the submitted promise to purchase details for further processing.
+
+Output:
+- The system should display a confirmation message that the promise to purchase has been submitted.
+
+Test 2: Auto-fill Property Address
+
+Input:
+- Broker selects a property that is for sale.
+
+Tests:
+- The system auto-fills the property address in the promise to purchase form.
+
+Output:
+- The system should display the correct property address in the promise to purchase form.
+
 # Team Members and Roles
 - Lead Front-end Developer: Huy Minh Le 
 - Front-end Developer/Secretary: Oyeyimika Adeoye
