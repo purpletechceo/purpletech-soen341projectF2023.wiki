@@ -1,4 +1,4 @@
-![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Meeting%20Minutes.png)
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Meeting%20Minutes.png)
 
 **The purpose of this page is to keep track of our team interactions.**
 
