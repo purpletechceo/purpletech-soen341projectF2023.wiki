@@ -1,31 +1,75 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Continuous%20Integration.png)
 
+Certainly, instead of deleting the default content in the workflow file, it's better to adjust it to match the desired configuration. Here's how you can adjust the default content in the workflow file accordingly:
 
-# Linting
-The first step involves linting—running a program, called a linter, to analyze code for potential errors. 
+1. **Navigate to Your GitHub Repository**:
+   
+   Open your GitHub repository where you want to set up the CI workflow.
 
-## Flake 8
-flake8 is used to check if code conforms to the standard Python coding style. 
+2. **Access the Actions Tab**:
+   
+   Click on the "Actions" tab at the top of your repository to access GitHub Actions.
 
-# Unit Testing 
-The second step is unit testing. A unit test is designed to check a single function, or unit, of code. Python comes with a standard unit testing library, but other libraries exist and are very popular. 
+3. **Create a New Workflow**:
 
-## Pytest
-A standard practice that goes hand in hand with testing is calculating code coverage. Code coverage is the percentage of source code that is covered by the tests. pytest has an extension, pytest-cov, that helps you understand your code coverage.
+   Click on the "New workflow" button to create a new workflow for your repository.
 
-# Installation
-Run the following commands on the terminal:
+4. **Select a Template or Start From Scratch**:
 
-`pip install flake8`
+   You can either select a template that matches your project's technology stack or start from scratch. 
 
-`pip install pytest`
+5. **Name Your Workflow**:
 
-`pip install pytest-cov`
+   In the code editor, you can specify a name for your workflow. For example, you can name it "CI" which stands for Continuous Integration.
 
-# Requirements
-As these are external packages, these dependencies should be included in the requirements.txt file. 
+6. **Adjust the Default Content**:
 
-`pip freeze > requirements.txt`
+   Instead of deleting the default content, you can adjust it according to your requirements. 
 
-# Statistics
-`flake8 --statistics`
+```yaml
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v2
+
+      - name: Set up Python
+        uses: actions/setup-python@v2
+        with:
+          python-version: 3.8
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+
+      - name: Run tests
+        run: |
+          pytest tests/
+```
+
+In this adjusted configuration:
+
+- The workflow is triggered on `push` events to the `main` branch.
+
+- There is one job named `build` that runs on the `ubuntu-latest` operating system. You can change the operating system to a different one if needed.
+
+- The steps include checking out the code, setting up Python 3.8, installing project dependencies from `requirements.txt`, and running tests using `pytest` on a `tests/` directory. You can customize these steps to match your project's structure and requirements.
+
+7. **Commit the Workflow File**:
+
+   After adjusting the content, click the "Start commit" button, add a commit message (e.g., "Add CI workflow"), and then click the "Commit new file" button.
+
+8. **GitHub Actions Workflow Execution**:
+
+   GitHub Actions will automatically detect the new workflow file and start executing the workflow whenever there is a push event to the `main` branch.
+
+By adjusting the default content instead of deleting it, you can start with a template that sets up some basic actions and then tailor it to your specific project needs.
