@@ -1,1 +1,1 @@
-https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Coding%20Standards.png
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Static%20Testing.png)
