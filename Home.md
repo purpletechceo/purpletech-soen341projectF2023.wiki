@@ -1,4 +1,5 @@
-![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%20Header%20-%20Home.png)
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Home.png)
+
 # **Core Features**
 ### USER STORY 1
 **Home Buyer Property Search**
