@@ -2,6 +2,7 @@
 
 Certainly, instead of deleting the default content in the workflow file, it's better to adjust it to match the desired configuration. Here's how you can adjust the default content in the workflow file accordingly:
 
+### Step 1: 
 1. **Navigate to Your GitHub Repository**:
    
    Open your GitHub repository where you want to set up the CI workflow.
