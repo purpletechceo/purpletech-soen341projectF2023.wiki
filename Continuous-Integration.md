@@ -1,4 +1,4 @@
-![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%Continouos%20Integration.png)
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Continuous%20Integration.png)
 
 
 # Linting
