@@ -71,11 +71,10 @@
    - Write unit tests for critical functions and components of your Streamlit app to ensure their correctness.
 
 ### Dependency Management
-    - Maintain a `requirements.txt` file to specify the dependencies required for your Streamlit app.
+   - Maintain a `requirements.txt` file to specify the dependencies required for your Streamlit app.
 
 ### Security
-    - Be cautious when handling user input and sensitive data. Sanitize and validate user input to prevent security vulnerabilities.
+   - Be cautious when handling user input and sensitive data. Sanitize and validate user input to prevent security vulnerabilities.
 
 ### Style and Formatting
-
-    - Follow a consistent coding style and formatting guide for your Streamlit app. Consider using code formatting tools (e.g., `black`) and linters (e.g., `flake8`) to enforce coding standards.
+   - Follow a consistent coding style and formatting guide for your Streamlit app. Consider using code formatting tools (e.g., `black`) and linters (e.g., `flake8`) to enforce coding standards.
