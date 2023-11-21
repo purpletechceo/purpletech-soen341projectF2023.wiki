@@ -67,7 +67,7 @@
 ### Version Control
    - Use version control (e.g., Git) to track changes in your Streamlit app's codebase. Commit code regularly with meaningful commit messages.
 
-## Testing
+### Testing
    - Write unit tests for critical functions and components of your Streamlit app to ensure their correctness.
 
 ### Dependency Management
