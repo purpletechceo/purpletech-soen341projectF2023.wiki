@@ -1,6 +1,6 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Static%20Testing.png)
 
-SonarQube (formerly known as SonarCube) is an open-source platform for continuous inspection of code quality. It helps developers and teams to analyze and monitor the quality of their codebase, identify and address issues, and ensure that code meets coding standards and best practices. SonarQube provides a range of static code analysis and code quality management features.
+SonarQube is an open-source platform for continuous inspection of code quality. It helps developers and teams to analyze and monitor the quality of their codebase, identify and address issues, and ensure that code meets coding standards and best practices. SonarQube provides a range of static code analysis and code quality management features.
 
 ### Step 1: Install and Configure SonarQube
 
