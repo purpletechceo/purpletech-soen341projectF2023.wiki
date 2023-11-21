@@ -12,9 +12,9 @@ SonarQube is an open-source platform for continuous inspection of code quality. 
 
 4. **Login or Create an Account**: You may need to create an admin account or log in with default credentials to access the SonarQube dashboard.
 
-### Step 2: Analyze Your Python Project
+### Step 2: Analyze Python Project
 
-To analyze your Python project with SonarQube, you'll typically use a combination of tools and plugins, including:
+To analyze the project with SonarQube, a combination of tools and plugins will be needed, including:
 
 1. **SonarScanner**: SonarScanner is a command-line tool that analyzes your code and sends the results to the SonarQube server.
 
