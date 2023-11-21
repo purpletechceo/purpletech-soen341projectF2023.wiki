@@ -1,6 +1,6 @@
 ![]()
 
-# Sprint 1
+### Sprint 1
 
 ### Plan for Sprint 2
 
@@ -42,5 +42,5 @@ For this Sprint there are a few risks we must consider:
 
 -   Unforeseen external factors
 
-#### Google sheet for Sprint 2 
+#### Sprint 2 
 https://docs.google.com/spreadsheets/d/1BJcU6_dGya_ZcgUT_gktHj3uYUG-qrElOD8zLwHwGek/edit?usp=sharing
