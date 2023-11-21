@@ -2,9 +2,9 @@
 
 ### Sprint 1
 
-## Plan for Sprint 2
+#### Plan for Sprint 2
 
-## **Objectives**
+#### Objectives
 
 After finishing the initial setup of the project in the first Sprint, the second Sprint will have for objectives:
 
@@ -24,7 +24,7 @@ After finishing the initial setup of the project in the first Sprint, the second
 
 -   Make sure everything is legible and organized correctly
 
-## **Dependencies and Risks**
+#### Dependencies and Risks
 
 Before starting the Sprint 2 there are a few tasks that must first be completed:
 
