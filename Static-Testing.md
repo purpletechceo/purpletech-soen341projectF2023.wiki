@@ -2,8 +2,6 @@
 
 SonarQube (formerly known as SonarCube) is an open-source platform for continuous inspection of code quality. It helps developers and teams to analyze and monitor the quality of their codebase, identify and address issues, and ensure that code meets coding standards and best practices. SonarQube provides a range of static code analysis and code quality management features.
 
-Here's an overview of how to use SonarQube for a Python project:
-
 ### Step 1: Install and Configure SonarQube
 
 1. **Install SonarQube**: You need to install SonarQube on a server or cloud instance. You can download it from the official website and follow the installation instructions for your specific environment (e.g., Linux, Windows, Docker).
