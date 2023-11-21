@@ -1,3 +1,6 @@
+![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Wiki%Continouos%20Integration.png)
+
+
 # Linting
 The first step involves linting—running a program, called a linter, to analyze code for potential errors. 
 
