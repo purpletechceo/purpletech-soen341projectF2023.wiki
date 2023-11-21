@@ -14,7 +14,7 @@ Certainly, instead of deleting the default content in the workflow file, it's be
 
    Click on the "New workflow" button to create a new workflow for your repository.
 
-### Step 4: Select a Template or Start From Scratch**:
+### Step 4: Select a Template or Start From Scratch
 
    You can either select a template that matches your project's technology stack or start from scratch. 
 
