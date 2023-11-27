@@ -313,6 +313,95 @@ Tests:
 Output:
 - The system should display the correct property address in the promise to purchase form.
 
+### USER STORY 7
+**Offer Management by Selling Broker**
+*As a real estate broker, I want to manage offers on my property listings so that I can efficiently handle buyer inquiries and facilitate property transactions.*
+
+**Acceptance Criteria:**
+- Given that I am logged in as a broker, when I navigate to my active property listings tab, then I should be able to view details of each offer made on any of my properties.
+- When I review an offer and decide to accept it then the property status changes to “Sold” and update the offer status to “Accepted” and the property should no longer appear in the homebuyer search menu.
+- When I review an offer and decide to reject it then the property listing status remains unchanged and the offer status is updated to “Rejected”.
+
+**Task Breakdown:**
+- In the active listings section, the broker can see all the offers made to any of their properties
+- The broker can select an offer and choose to accept it or reject it
+- Clicking the buttons shall behave according to the acceptance criteria
+
+**Acceptance Tests (AT):**  
+
+Test 1: Accept Offer  
+The user should be able to click a button to accept a selected offer. Upon clicking, the property is sold by having an offer status as "Accepted" that shall be visible to both the selling broker and the buying broker. Properties with an accepted purchase request is taken away from viewing from the main search page. 
+
+Input: 
+- A button to select an offer
+- A button to accept the offer 
+
+Tests: 
+- Test for whether the property is still visible on the main page
+- Test for whether "Sold" appears on the property listed by the selling broker
+- Test for offer being accepted shown on the offers list for both the selling broker and buying broker  
+
+Output:
+- OK 
+
+Test 2: Reject Offer  
+The user should be able to click a button to reject a selected offer. Upon clicking, the purchase request is rejected by having an offer status as "Rejected" that shall be visible to both the selling broker and the buying broker. Properties with a rejected purchase request is unchanged at the main search page. 
+
+Input: 
+- A button to select an offer
+- A button to reject the offer 
+
+Tests: 
+- Test for whether property remains unchanged on the main page as well as the selling broker's active properties page
+- Test for offer being rejected shown on the offers list for both the selling broker and buying broker  
+
+Output:
+- OK 
+
+### USER STORY 8
+**Mortgage Calculator**
+*As a home buyer, I want to be able to calculate my mortgage estimate so that I can have an idea of my expenses on the property of my interest and plan accordingly.
+
+**Acceptance Criteria:**
+- Given the mortgage calculator interface, when I enter the principal loan amount (P), monthly interest rate (r), and the number of payments (n), then the system should validate that all input values are non-negative and within reasonable ranges.
+- Given valid input values, when I click the “Calculate” button, then the system should compute the total monthly mortgage payment (M) using the formula provided.
+- Given a calculated monthly mortgage payment, when the calculation is successful, then the system should display the result to the me.
+
+**Task Breakdown:**
+- Create an user interface for entering loan details
+- Develop the backend logic to compute the mortgage payment using the provided formula.
+- Implement input validation logic to handle non-numeric or negative values.
+
+**Acceptance Tests (AT):**  
+
+Test 1: Input Validation  
+The user should be able to input data into fields and each of which is tested for validation. Invalid data or unrealistic data is tested and notified to the user. Calculation follows the appropriate formula to display the month mortgage estimate to the user. 
+
+Input: 
+- A number for the principal loan amount
+- A number for the monthly interest rate
+- A number for the number of payments
+
+Tests: 
+- Test for whether each of the values are non-negative
+- Test for whether all the fields have been filled with data
+- Test for whether each of the values are too high or too low
+
+Output:
+- OK or warning message indicating input data is invalid, an empty field or data out of range
+
+Test 2: Monthly Mortgage Calculation  
+The user clicks a button to calculate their monthly payments after they have filled out all the fields with appropriate data. The system calculated and returns the monthly mortgage.
+
+Input: 
+- A button to calculate the mortgage
+
+Tests: 
+- Test for whether the monthly payment returned is correct following the provided formula
+
+Output:
+- OK 
+
 # Team Members and Roles
 - Lead Front-end Developer: Huy Minh Le 
 - Front-end Developer/Secretary: Oyeyimika Adeoye
