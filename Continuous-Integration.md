@@ -1,6 +1,6 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Continuous%20Integration.png)
 
-Certainly, instead of deleting the default content in the workflow file, it's better to adjust it to match the desired configuration. Here's how you can adjust the default content in the workflow file accordingly:
+Without a doubt, instead of deleting the default content in the workflow file, it's better to adjust it to match the desired configuration. Here's how you can adjust the default content in the workflow file accordingly:
 
 ### Step 1: Navigate to the desired GitHub Repository
    
