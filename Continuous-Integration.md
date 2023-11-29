@@ -1,6 +1,6 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Continuous%20Integration.png)
 
-### Elements of the GitHub Actions Workflow Configuration:
+### Elements of the GitHub Actions Workflow Configuration
 
 #### 1. Workflow Name:
 ```yaml
@@ -85,15 +85,15 @@ In the "pre-hook" job, this step installs the `pytest` testing framework.
 ```
 This step executes the `pytest` command on the test files located in the "sprint-4/tests/" directory. It runs your unit tests to ensure that your code behaves as expected.
 
-### Difference Between "Pre-Hook" and "Continuous Integration":
+### Difference Between "Pre-Hook" and "Continuous Integration"
 
 - **Pre-Hook Job**: The "pre-hook" job is designed to run tests before any other CI tasks. It's often used to quickly verify that the codebase is in a working state before running more time-consuming CI tasks. In this configuration, it installs project dependencies, including `pytest`, and then runs the tests.
 
 - **Continuous Integration (CI) Job**: The "continuous-integration" job is responsible for the main CI tasks. It typically includes steps like checking out the code, updating dependencies, and performing various build, test, and deployment tasks. In this configuration, it updates `pip`, installs project dependencies, and performs additional CI steps.
 
-### Why Running Tests Before CI Is Important:
+### Why Running Tests Before CI Is Important
 
-Running tests before the main CI tasks have several benefits:
+Running tests before the main CI tasks have several benefits, such as:
 
 1. **Fast Feedback**: Running tests early in the workflow provides quick feedback to developers. If tests fail, developers can address issues promptly, reducing the time wasted on subsequent CI tasks.
 
@@ -102,5 +102,3 @@ Running tests before the main CI tasks have several benefits:
 3. **Efficient Resource Usage**: Running tests on an unstable codebase can waste resources and time. Running tests first can save resources by avoiding unnecessary CI steps when the code is known to be broken.
 
 4. **Improved Workflow Efficiency**: By identifying and addressing issues at the earliest stage possible, the workflow becomes more efficient and less error-prone.
-
-In summary, running tests before CI is a best practice to ensure code quality and efficiency in the development process. It allows you to catch and fix issues early, leading to more reliable and faster workflows.
