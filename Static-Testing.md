@@ -1,84 +1,45 @@
 ![](https://github.com/purpletechceo/purpletech-soen341projectF2023/blob/main/Wiki/Static%20Testing.png)
 
-SonarQube is an open-source platform for continuous inspection of code quality. It helps developers and teams to analyze and monitor the quality of their codebase, identify and address issues, and ensure that code meets coding standards and best practices. SonarQube provides a range of static code analysis and code quality management features.
+SonarQube is a widely used static analysis tool that helps organizations improve the quality and maintainability of their code by identifying and highlighting code issues, vulnerabilities, and code smells. It performs automated code analysis on a wide range of programming languages to detect issues early in the development process. 
 
-### Step 1: Install and Configure SonarQube
+To install SonarQube on a Windows system, you would typically follow these steps:
 
-1. **Install SonarQube**: You need to install SonarQube on a server or cloud instance. You can download it from the official website and follow the installation instructions for your specific environment (e.g., Linux, Windows, Docker).
+1. **Get the Requirements**:
+   - Ensure that you have a compatible version of Java Development Kit (JDK) installed on your Windows machine. SonarQube requires Java to run. You can download and install the JDK from the official Oracle website or use OpenJDK.
 
-2. **Start SonarQube**: After installation, start the SonarQube server.
+2. **Install SonarQube**:
+   - Download the SonarQube Community Edition for Windows from the official SonarQube website (https://www.sonarqube.org/downloads/).
+   - Extract the downloaded archive to a directory of your choice on your Windows machine.
 
-3. **Access the SonarQube Web Interface**: You can access the SonarQube web interface by opening a web browser and navigating to the URL where SonarQube is running (usually http://localhost:9000 by default).
+3. **Set Up SonarQube**:
+   - Navigate to the directory where SonarQube is installed.
+   - Open the `conf` folder and locate the `sonar.properties` file.
+   - Configure SonarQube by editing the `sonar.properties` file as needed. This may involve specifying database settings, server settings, and other configurations.
 
-4. **Login or Create an Account**: You may need to create an admin account or log in with default credentials to access the SonarQube dashboard.
-
-### Step 2: Analyze Python Project
-
-To analyze the project with SonarQube, a combination of tools and plugins will be needed, including:
-
-1. **SonarScanner**: SonarScanner is a command-line tool that analyzes your code and sends the results to the SonarQube server.
-
-   - Download and install the SonarScanner for your platform.
-
-2. **SonarQube Python Plugin**: Install the SonarQube Python plugin to enable Python-specific analysis.
-
-   - In the SonarQube web interface, navigate to "Administration" -> "Marketplace" and search for the Python plugin. Install it from the marketplace.
-
-3. **Create a SonarQube Project**:
-
-   - In the SonarQube web interface, create a new project for your Python codebase.
-   - Generate a token for the project, which you'll use during analysis.
-
-4. **Configure Analysis**:
-
-   - In your Python project directory, create a `sonar-project.properties` file (or `sonar-project.yml` for YAML configuration) with the necessary configuration settings. Here's an example `sonar-project.properties` file:
-
-     ```properties
-     sonar.projectKey=my-python-project
-     sonar.sources=.
-     sonar.language=py
-     sonar.python.version=3.x
-     sonar.host.url=http://localhost:9000
-     sonar.login=<your-sonar-token>
+4. **Start SonarQube**:
+   - Open a command prompt and navigate to the SonarQube installation directory.
+   - Run the following command to start SonarQube:
+     ```
+     bin\windows-x86-64\StartSonar.bat
      ```
 
-     - `sonar.projectKey`: Unique identifier for your project in SonarQube.
-     - `sonar.sources`: Path to the directory containing your Python code.
-     - `sonar.language`: Language (in this case, `py` for Python).
-     - `sonar.python.version`: Python version used in your project.
-     - `sonar.host.url`: URL of your SonarQube server.
-     - `sonar.login`: The generated authentication token for your project.
+5. **Install SonarScanner**:
+   - Download the SonarScanner for Windows from the official SonarQube website (https://docs.sonarqube.org/latest/analysis/scan/sonarscanner/).
+   - Extract the downloaded archive to a directory of your choice.
 
-### Step 3: Run SonarScanner
+6. **Set Up SonarScanner**:
+   - Add the directory containing the SonarScanner executable to your system's PATH environment variable. This allows you to run `sonar-scanner` from any location in the command prompt.
 
-1. Open a terminal or command prompt.
+7. **Analyze Code**:
+   - In your project directory, create a `sonar-project.properties` file to configure the SonarQube analysis. This file typically contains information about your project and SonarQube server settings.
+   - Run the SonarScanner by executing the following command in your project directory:
+     ```
+     sonar-scanner
+     ```
 
-2. Navigate to your Python project directory.
+8. **Check the Report**:
+   - Once the analysis is complete, you can access the SonarQube web interface by opening a web browser and navigating to `http://localhost:9000` (by default).
+   - Log in with the default credentials (admin/admin) or the credentials you specified during SonarQube setup.
+   - You can view detailed reports on code quality, issues, and other metrics for your project within the SonarQube dashboard.
 
-3. Run the SonarScanner command with the location of your `sonar-project.properties` file:
-
-   ```bash
-   sonar-scanner -Dproject.settings=sonar-project.properties
-   ```
-
-4. The SonarScanner will analyze your Python code based on the configuration and send the results to the SonarQube server.
-
-### Step 4: View Results in SonarQube
-
-1. Go back to the SonarQube web interface.
-
-2. Navigate to your project in the dashboard.
-
-3. You will see detailed code quality metrics, including:
-
-   - Code smells
-   - Bugs
-   - Security vulnerabilities
-   - Code coverage (if configured)
-   - Duplication
-   - Complexity
-   - Maintainability
-
-4. Use the SonarQube interface to review the analysis results, identify issues, and take action to improve your code quality.
-
-SonarQube provides an extensive range of features for code quality management, including custom coding rules, integration with CI/CD pipelines, and historical tracking of code quality trends. It helps you maintain and improve the quality of your Python projects by identifying and addressing code issues early in the development process.
+By following these steps, you can install, set up, and run SonarQube on a Windows system, allowing you to perform static code analysis and gain insights into the quality of your codebase.
