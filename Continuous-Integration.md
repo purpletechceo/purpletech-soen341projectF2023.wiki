@@ -2,13 +2,13 @@
 
 ### Elements of the GitHub Actions Workflow Configuration
 
-#### 1. Workflow Name:
+#### 1. Workflow Name
 ```yaml
 name: CI
 ```
 This defines the name of the GitHub Actions workflow. It's a human-readable identifier for your workflow.
 
-#### 2. Trigger Events:
+#### 2. Trigger Events
 ```yaml
 on:
   push:
@@ -20,7 +20,7 @@ on:
 ```
 This section specifies the events that trigger the workflow. In this case, the workflow is triggered on pushes and pull requests to the "main" branch. When these events occur, GitHub Actions will start running the defined jobs.
 
-#### 3. Jobs:
+#### 3. Jobs
 ```yaml
 jobs:
   pre-hook:
@@ -30,7 +30,7 @@ jobs:
 ```
 Jobs are the individual units of work within a GitHub Actions workflow. Each job represents a specific task that you want to perform. In this configuration, there are two jobs: "pre-hook" and "continuous-integration."
 
-#### 4. Job Configuration:
+#### 4. Job Configuration
 Each job includes the following elements:
 
 - `runs-on`:
@@ -47,7 +47,7 @@ Each job includes the following elements:
   ```
   When you want a job to run on multiple platforms (in this case, Linux, macOS, and Windows), you can define a matrix of configurations using `strategy`. It allows you to run the same job on different environments.
 
-#### 5. Job Steps:
+#### 5. Job Steps
 Each job consists of a series of steps that define the tasks to be executed. Steps are executed sequentially.
 
 ##### - Checkout code (used in continuous-integration job):
