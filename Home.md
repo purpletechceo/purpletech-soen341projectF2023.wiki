@@ -296,6 +296,8 @@ Input:
 
 Tests:
 - The system displays the promise to purchase form when a broker selects a property that is for sale.
+- Test for whether any data is missing 
+- Test for whether any data is invalid (e.g non-negative price)
 - The system saves the submitted promise to purchase details for further processing.
 
 Output:
