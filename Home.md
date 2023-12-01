@@ -302,6 +302,7 @@ Tests:
 
 Output:
 - The system should display a confirmation message that the promise to purchase has been submitted.
+- OK or error message indicating missing fields or invalid data
 
 Test 2: Auto-fill Property Address\
 The broker should be able to select a property that is for sale. The system should auto-fill the property address in the promise to purchase form and display the correct property address.
